@@ -1,61 +1,39 @@
-<h1 align="center">Hi 👋, I'm Ali Toprak Tuğtekin</h1>
-<h3 align="center">Computer Engineer | Full-Stack & Machine Learning Developer</h3>
+# Ali Toprak Tuğtekin
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alitopraktug&label=Profile%20views&color=0e75b6&style=flat" alt="alitopraktug" /> </p>
+**Data engineer in the making: Python, SQL, data pipelines and applied AI**
 
-I'm a computer engineer who enjoys turning messy, real-world problems into clean, working products. I build full-stack web applications for real businesses, and Python tools that bring machine learning, computer vision and document processing into everyday workflows. Across my projects I care about the same things: software that explains its decisions, fails safely, and is pleasant to use.
+Final-year Computer Engineering student in Ankara, graduating in February 2027. I build pipelines that take raw files and event streams to tested SQL models, machine-learning scores and APIs, and I report where the results fall short.
 
-- 🔭 I'm currently working on [**DocFlow**](https://github.com/alitopraktug/docflow), which turns invoices into verified tables with OCR, resumable background jobs and human review
-- 💼 I've built websites for businesses in the UK and Turkey, including the production site of [**ViaFortis**](https://www.viafortis.co.uk)
-- 🌱 I'm focused on backend systems, applied machine learning and explainable products
-- ⚡ My projects are designed, developed and maintained under the **ATT** signature
-- 📫 The best way to reach me is [LinkedIn](https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341/)
+Open to junior **Data Engineer**, **Analytics Engineer** and **AI Engineer** roles from 15 January 2027, in Ankara or Istanbul.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ali-toprak-tuğtekin-b97b11341" height="30" width="40" /></a>
-</p>
+[LinkedIn](https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/> </a>
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="40" height="40"/> </a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/> </a>
-<a href="https://streamlit.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="streamlit" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/> </a>
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/> </a>
-<a href="https://supabase.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40"/> </a>
-<a href="https://www.prisma.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="prisma" width="40" height="40"/> </a>
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit_learn" width="40" height="40"/> </a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a>
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/> </a>
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="40" height="40"/> </a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> </a>
-</p>
+## Data and AI projects
 
-<h3 align="left">Featured Projects:</h3>
+| Project | What it does | Result | Built with |
+|---|---|---|---|
+| [**KrediRadar**](https://github.com/alitopraktug/krediradar) | Credit-risk pipeline on 1,056,320 real bank transactions | Catches 21 of 26 problem loans by reviewing 41 of 196 | dbt · DuckDB · Airflow · MLflow · FastAPI |
+| [**Bank Churn Platform**](https://github.com/alitopraktug/bank-churn-platform) | Lakehouse, churn model, drift monitoring, text-to-SQL and RAG on synthetic data | AUC 0.84, 4.6× lift in the top 10% | dbt · Airflow · XGBoost · MLflow · Claude API |
+| [**MakineNabız**](https://github.com/alitopraktug/makinenabiz) | Live machine monitoring from sensor to work order | 400 readings/s at p95 72 ms, none lost | MQTT · PostgreSQL · FastAPI · Next.js · Flutter |
+| [**BotSınavı**](https://github.com/alitopraktug/botsinavi) | Tests Turkish customer-service bots before launch | Pass rate 59% → 82% over three versions | Python · Ollama · LLM judge |
+| [**DocFlow**](https://github.com/alitopraktug/docflow) | Turns invoices into checked tables, with human review | Every value linked to its place on the page | FastAPI · Tesseract · SQLite |
+| [**ModelPulse**](https://github.com/alitopraktug/modelpulse) | Data drift and model performance monitoring | Explainable health score | SciPy · scikit-learn · Streamlit |
 
-| Project | What it does | Built with |
+## Apps and websites
+
+| Project | What it is | Built with |
 |---|---|---|
-| [**DocFlow**](https://github.com/alitopraktug/docflow) | Turns invoices and purchase orders into verified, exportable tables with OCR, cross-checks, resumable jobs and human review | Python · FastAPI · Tesseract · SQLite |
-| [**ViaFortis**](https://www.viafortis.co.uk) | Production website for a UK carpentry and aluminium fencing company, with product catalogue, cart and Stripe payments | Next.js · TypeScript · Stripe |
-| [**LRN Hukuk**](https://github.com/alitopraktug/lrn-hukuk-web) | Corporate website and content management panel for a law firm in Ankara | Next.js · Prisma · PostgreSQL |
-| [**ModelPulse**](https://github.com/alitopraktug/modelpulse) | Machine learning model monitoring with data drift detection and an explainable health score | Python · Streamlit · SciPy |
-| [**HireSense AI**](https://github.com/alitopraktug/hiresense-ai) | Explainable resume and job description matching with semantic embeddings | Python · Sentence-BERT · Streamlit |
-| [**Akis**](https://github.com/alitopraktug/akis-adaptive-planner) | Local-first planner that learns when your work actually gets done | Python · scikit-learn · Streamlit |
-| [**EBATTBOY Arcade**](https://github.com/alitopraktug/ebattboy-ar-arcade) | Arcade games controlled entirely with hand gestures through a webcam | Python · OpenCV · MediaPipe · Pygame |
-| [**Phishing Email Classifier**](https://github.com/alitopraktug/email-nlp-classification) | NLP classification of phishing e-mails with class balancing and model comparison | Python · scikit-learn · SMOTE |
-| [**Konsept**](https://github.com/alitopraktug/konsept) | E-commerce website for exotic fruits | Next.js · Supabase · Tailwind CSS |
-| [**NexusAssistant**](https://github.com/alitopraktug/NexusAssistant) | Desktop productivity assistant with tasks, reminders, finance and portfolio tracking | C++ · Visual Studio |
+| [**SonLokma**](https://github.com/alitopraktug/sonlokma) | Surplus-food marketplace, built in a team; I work on the Flutter customer app | Flutter · Node.js · PostgreSQL |
+| [**SyncNotes**](https://github.com/alitopraktug/syncnotes) | Offline-first notes with conflict resolution | TypeScript · IndexedDB |
+| [**Katkı Tarayıcı**](https://github.com/alitopraktug/katki-tarayici) | Explains food additives from a barcode or label photo | React Native · Cloudflare Workers · OCR |
+| [**Reklamdaki Oyun**](https://github.com/alitopraktug/reklamdaki-oyun) | Mobile game that makes fake ad games playable | Unity · C# |
+| [**ViaFortis**](https://www.viafortis.co.uk) | Live shop for a UK fencing company ([code](https://github.com/alitopraktug/viafortis-web)) | Next.js · Stripe |
+| [**LRN Hukuk**](https://github.com/alitopraktug/lrn-hukuk-web) | Law firm website with a content panel | Next.js · Prisma · PostgreSQL |
+| [**Konsept**](https://konsept-phi.vercel.app) | Exotic fruit store with an admin panel ([code](https://github.com/alitopraktug/konsept)) | Next.js · Supabase |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=alitopraktug&show_icons=true&locale=en&layout=compact" alt="alitopraktug" /></p>
+## Tools I use
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alitopraktug&show_icons=true&locale=en" alt="alitopraktug" /></p>
+**Data:** SQL, dbt, Apache Airflow, DuckDB, PostgreSQL, Parquet, MQTT<br>
+**ML and AI:** scikit-learn, XGBoost, MLflow, RAG, LLM evaluation<br>
+**Backend and web:** Python, FastAPI, TypeScript, Next.js, Flutter<br>
+**Practice:** Docker, Linux, GitHub Actions, pytest
