@@ -1,39 +1,42 @@
 # Ali Toprak Tuğtekin
 
-**Data engineer in the making: Python, SQL, data pipelines and applied AI**
+Final-year Computer Engineering student in Ankara, graduating in February 2027.
 
-Final-year Computer Engineering student in Ankara, graduating in February 2027. I build pipelines that take raw files and event streams to tested SQL models, machine-learning scores and APIs, and I report where the results fall short.
+I build data, AI and backend systems. I measure how well they work and write down where they fall short.
 
-Open to junior **Data Engineer**, **Analytics Engineer** and **AI Engineer** roles from 15 January 2027, in Ankara or Istanbul.
+Open to junior **software**, **AI** and **data engineering** roles from 15 January 2027, in Ankara or Istanbul. [LinkedIn](https://linkedin.com/in/ali-toprak-tu%C4%9Ftekin-b97b11341/)
 
-[LinkedIn](https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341/)
+## Selected projects
 
-## Data and AI projects
+**[KrediRadar](https://github.com/alitopraktug/krediradar)** · credit-risk pipeline on 1,056,320 real, anonymised bank transactions<br>
+On loans from a year the model had not seen, it finds 21 of 26 problem loans by reviewing 41 of 196.<br>
+<sub>dbt, DuckDB, Airflow, MLflow, FastAPI</sub>
 
-| Project | What it does | Result | Built with |
-|---|---|---|---|
-| [**KrediRadar**](https://github.com/alitopraktug/krediradar) | Credit-risk pipeline on 1,056,320 real bank transactions | Catches 21 of 26 problem loans by reviewing 41 of 196 | dbt · DuckDB · Airflow · MLflow · FastAPI |
-| [**Bank Churn Platform**](https://github.com/alitopraktug/bank-churn-platform) | Lakehouse, churn model, drift monitoring, text-to-SQL and RAG on synthetic data | AUC 0.84, 4.6× lift in the top 10% | dbt · Airflow · XGBoost · MLflow · Claude API |
-| [**MakineNabız**](https://github.com/alitopraktug/makinenabiz) | Live machine monitoring from sensor to work order | 400 readings/s at p95 72 ms, none lost | MQTT · PostgreSQL · FastAPI · Next.js · Flutter |
-| [**BotSınavı**](https://github.com/alitopraktug/botsinavi) | Tests Turkish customer-service bots before launch | Pass rate 59% → 82% over three versions | Python · Ollama · LLM judge |
-| [**DocFlow**](https://github.com/alitopraktug/docflow) | Turns invoices into checked tables, with human review | Every value linked to its place on the page | FastAPI · Tesseract · SQLite |
-| [**ModelPulse**](https://github.com/alitopraktug/modelpulse) | Data drift and model performance monitoring | Explainable health score | SciPy · scikit-learn · Streamlit |
+**[MakineNabız](https://github.com/alitopraktug/makinenabiz)** · machine monitoring from sensor to work order, with a live dashboard and a phone app for technicians<br>
+Stores 400 simulated readings per second at p95 72 ms. The warning rule was also tested on real NASA bearing data, false alarms included.<br>
+<sub>MQTT, PostgreSQL, FastAPI, Next.js, Flutter</sub>
 
-## Apps and websites
+**[BotSınavı](https://github.com/alitopraktug/botsinavi)** · tests Turkish customer-service chatbots before customers meet them<br>
+Over three versions of a bot, the pass rate went from 59% to 82% and leaks of a secret code from 6 to 0.<br>
+<sub>Python, Ollama, LLM judge, statistics</sub>
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**SonLokma**](https://github.com/alitopraktug/sonlokma) | Surplus-food marketplace, built in a team; I work on the Flutter customer app | Flutter · Node.js · PostgreSQL |
-| [**SyncNotes**](https://github.com/alitopraktug/syncnotes) | Offline-first notes with conflict resolution | TypeScript · IndexedDB |
-| [**Katkı Tarayıcı**](https://github.com/alitopraktug/katki-tarayici) | Explains food additives from a barcode or label photo | React Native · Cloudflare Workers · OCR |
-| [**Reklamdaki Oyun**](https://github.com/alitopraktug/reklamdaki-oyun) | Mobile game that makes fake ad games playable | Unity · C# |
-| [**ViaFortis**](https://www.viafortis.co.uk) | Live shop for a UK fencing company ([code](https://github.com/alitopraktug/viafortis-web)) | Next.js · Stripe |
-| [**LRN Hukuk**](https://github.com/alitopraktug/lrn-hukuk-web) | Law firm website with a content panel | Next.js · Prisma · PostgreSQL |
-| [**Konsept**](https://konsept-phi.vercel.app) | Exotic fruit store with an admin panel ([code](https://github.com/alitopraktug/konsept)) | Next.js · Supabase |
+**[DocFlow](https://github.com/alitopraktug/docflow)** · turns invoices and photos of them into checked tables<br>
+Every value links to its place on the page. Values it cannot verify go to a person.<br>
+<sub>FastAPI, Tesseract OCR, SQLite, Docker</sub>
 
-## Tools I use
+**[Bank Churn Platform](https://github.com/alitopraktug/bank-churn-platform)** · from raw bank exports to a monitored churn model and guarded text-to-SQL, on synthetic data<br>
+A simple model did as well as XGBoost: AUC 0.84, with 4.6 times more churners than random in its top 10%.<br>
+<sub>dbt, Airflow, scikit-learn, MLflow, FastAPI</sub>
 
-**Data:** SQL, dbt, Apache Airflow, DuckDB, PostgreSQL, Parquet, MQTT<br>
-**ML and AI:** scikit-learn, XGBoost, MLflow, RAG, LLM evaluation<br>
-**Backend and web:** Python, FastAPI, TypeScript, Next.js, Flutter<br>
-**Practice:** Docker, Linux, GitHub Actions, pytest
+## Also
+
+- **[SonLokma](https://github.com/alitopraktug/sonlokma)**: marketplace for surplus food, built in a team of three. I work on the Flutter customer app.
+- **[SyncNotes](https://github.com/alitopraktug/syncnotes)**: notes that work offline, then sync and resolve conflicts.
+- **[ModelPulse](https://github.com/alitopraktug/modelpulse)**: finds data drift and drops in model quality.
+- **[Katkı Tarayıcı](https://github.com/alitopraktug/katki-tarayici)**: explains food additives from a barcode or a photo of the label.
+- **[Reklamdaki Oyun](https://github.com/alitopraktug/reklamdaki-oyun)**: a Unity game that makes the fake games from ads playable.
+- **Client websites**: [ViaFortis](https://www.viafortis.co.uk), an online shop for a UK fencing company, and [Konsept](https://konsept-phi.vercel.app), a store for exotic fruit.
+
+## Tools
+
+Python, SQL, TypeScript · FastAPI, PostgreSQL, Next.js, Flutter · dbt, Airflow, DuckDB, scikit-learn, MLflow · Docker, GitHub Actions, pytest
