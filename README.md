@@ -1,6 +1,10 @@
-# Software, data and AI projects
+# Ali Toprak Tuğtekin
 
-Data, AI and backend systems. Each project says how well it works and where it falls short.
+Final-year Computer Engineering student in Ankara, graduating in February 2027.
+
+I build data, AI and backend systems. I measure how well they work and write down where they fall short.
+
+Open to junior **software**, **AI** and **data engineering** roles from 15 January 2027, in Ankara or Istanbul. [LinkedIn](https://linkedin.com/in/ali-toprak-tu%C4%9Ftekin-b97b11341/)
 
 ## Selected projects
 
@@ -30,7 +34,7 @@ A simple model did as well as XGBoost: AUC 0.84, with 4.6 times more churners th
 
 ## Also
 
-- **[SonLokma](https://github.com/alitopraktug/sonlokma)**: marketplace for surplus food, built in a team of three.
+- **[SonLokma](https://github.com/alitopraktug/sonlokma)**: marketplace for surplus food, built in a team of three. I work on the Flutter customer app.
 - **[SyncNotes](https://github.com/alitopraktug/syncnotes)**: notes that work offline, then sync and resolve conflicts.
 - **[ModelPulse](https://github.com/alitopraktug/modelpulse)**: finds data drift and drops in model quality.
 - **[Katkı Tarayıcı](https://github.com/alitopraktug/katki-tarayici)**: explains food additives from a barcode or a photo of the label.
