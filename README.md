@@ -1,12 +1,12 @@
-# Ali Toprak Tuğtekin
+# Software, data and AI projects
 
-Final-year Computer Engineering student in Ankara, graduating in February 2027.
-
-I build data, AI and backend systems. I measure how well they work and write down where they fall short.
-
-Open to junior **software**, **AI** and **data engineering** roles from 15 January 2027, in Ankara or Istanbul. [LinkedIn](https://linkedin.com/in/ali-toprak-tu%C4%9Ftekin-b97b11341/)
+Data, AI and backend systems. Each project says how well it works and where it falls short.
 
 ## Selected projects
+
+**[YediCan](https://github.com/alitopraktug/yedican)** · keeps an AI agent's long job going when the process running it crashes<br>
+More than 3,000 worker processes were killed on purpose in three test runs. No recorded step was lost or done twice.<br>
+<sub>Python, PostgreSQL, FastAPI, Next.js, Docker, Kubernetes, Prometheus</sub>
 
 **[KrediRadar](https://github.com/alitopraktug/krediradar)** · credit-risk pipeline on 1,056,320 real, anonymised bank transactions<br>
 On loans from a year the model had not seen, it finds 21 of 26 problem loans by reviewing 41 of 196.<br>
@@ -30,7 +30,7 @@ A simple model did as well as XGBoost: AUC 0.84, with 4.6 times more churners th
 
 ## Also
 
-- **[SonLokma](https://github.com/alitopraktug/sonlokma)**: marketplace for surplus food, built in a team of three. I work on the Flutter customer app.
+- **[SonLokma](https://github.com/alitopraktug/sonlokma)**: marketplace for surplus food, built in a team of three.
 - **[SyncNotes](https://github.com/alitopraktug/syncnotes)**: notes that work offline, then sync and resolve conflicts.
 - **[ModelPulse](https://github.com/alitopraktug/modelpulse)**: finds data drift and drops in model quality.
 - **[Katkı Tarayıcı](https://github.com/alitopraktug/katki-tarayici)**: explains food additives from a barcode or a photo of the label.
